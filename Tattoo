@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MikeBruff Ironman Tattoo Foundation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            padding: 40px;
+            text-align: center;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            max-width: 600px;
+            margin: auto;
+            box-shadow: 0px 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #cc0000;
+        }
+        img {
+            width: 200px;
+            margin-top: 20px;
+        }
+        p {
+            font-size: 18px;
+        }
+        .button {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 20px;
+            background: #cc0000;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+        .small {
+            margin-top: 20px;
+            font-size: 12px;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>MikeBruff Ironman Tattoo Foundation</h1>
+        <p>
+            Dedicated to supporting the noble cause of ensuring all 
+            <strong>Ironman participants can get a calf tattoo upon finishing.</strong>
+        </p>
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Ironman_logo.svg/320px-Ironman_logo.svg.png" alt="Ironman Logo">
+
+        <p>
+            Since our founding in 2025, we have proudly raised… absolutely zero dollars.
+            But we have raised *awareness*, which is basically the same thing.
+        </p>
+
+        <a class="button" href="#">Donate Imaginary Money</a>
+
+        <p class="small">
+            This website is a parody and not affiliated with Ironman®, Mike Bruff, or any reality whatsoever.
+        </p>
+    </div>
+</body>
+</html>
